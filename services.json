@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Startup Website",
+    "category": "Website",
+    "price": "₹2,999",
+    "desc": "Modern responsive website for your brand."
+  },
+  {
+    "id": 2,
+    "name": "Pitch / Business Presentation",
+    "category": "Presentation",
+    "price": "₹999",
+    "desc": "Clean slide deck for clients and investors."
+  },
+  {
+    "id": 3,
+    "name": "Social Media & Poster Pack",
+    "category": "Design",
+    "price": "₹799",
+    "desc": "Eye-catching promotional posts and posters."
+  },
+  {
+    "id": 4,
+    "name": "Visiting Card Design",
+    "category": "Branding",
+    "price": "₹499",
+    "desc": "Print-ready business card design."
+  },
+  {
+    "id": 5,
+    "name": "logo design",
+    "category": "service",
+    "price": "299",
+    "desc": "Professional, custom logo design tailored to your brand identity, ensuring a unique and memorable visual presence for your business."
+  }
+]
